@@ -1,0 +1,122 @@
+
+> boutique-shop@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 525ms
+
+○ Compiling / ...
+ HEAD / 200 in 3.8s (next.js: 3.4s, application-code: 391ms)
+ GET / 200 in 123ms (next.js: 9ms, application-code: 115ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RedirectBoundary>
+      <RedirectErrorBoundary router={{...}}>
+        <Head>
+        <__next_root_layout_boundary__>
+          <SegmentViewNode type="layout" pagePath="src/layout...">
+            <SegmentTrieNode>
+            <link>
+            <script>
+            <script>
+            <script>
+            <RootLayout>
+              <html lang="en">
+                <body className="inter_5901...">
+                  <CartProvider>
+                    <div className="flex flex-...">
+                      <Header>
+                      <main>
+                      <Footer>
+                        <footer className="bg-seconda...">
+                          <div className="container ...">
+                            <div className="grid grid-...">
+                              <div>
+                              <div>
+                              <div>
+                              <div>
+                                <h4>
+                                <p>
+                                <form className="flex gap-2">
+                                  <input
+                                    type="email"
+                                    placeholder="Email Address"
+                                    className="bg-primary border border-gray-200 px-3 py-2 text-sm w-full focus:outlin..."
+-                                   style={{caret-color:"transparent"}}
+                                  >
+                                  ...
+                            ...
+        ...
+
+ GET /shop 200 in 566ms (next.js: 512ms, application-code: 54ms)
+ GET /product/p1 200 in 1878ms (next.js: 1810ms, application-code: 68ms)
+ GET / 200 in 88ms (next.js: 5ms, application-code: 83ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <RedirectBoundary>
+      <RedirectErrorBoundary router={{...}}>
+        <Head>
+        <__next_root_layout_boundary__>
+          <SegmentViewNode type="layout" pagePath="src/layout...">
+            <SegmentTrieNode>
+            <link>
+            <script>
+            <script>
+            <script>
+            <RootLayout>
+              <html lang="en">
+                <body className="inter_5901...">
+                  <CartProvider>
+                    <div className="flex flex-...">
+                      <Header>
+                      <main>
+                      <Footer>
+                        <footer className="bg-seconda...">
+                          <div className="container ...">
+                            <div className="grid grid-...">
+                              <div>
+                              <div>
+                              <div>
+                              <div>
+                                <h4>
+                                <p>
+                                <form className="flex gap-2">
+                                  <input
+                                    type="email"
+                                    placeholder="Email Address"
+                                    className="bg-primary border border-gray-200 px-3 py-2 text-sm w-full focus:outlin..."
+-                                   style={{caret-color:"transparent"}}
+                                  >
+                                  ...
+                            ...
+        ...
+
+ GET /shop 200 in 33ms (next.js: 3ms, application-code: 30ms)
+ GET /product/p1 200 in 106ms (next.js: 25ms, application-code: 81ms)
+ GET /cart 200 in 691ms (next.js: 582ms, application-code: 109ms)
+ GET /checkout 200 in 489ms (next.js: 451ms, application-code: 37ms)
+ GET /about 200 in 558ms (next.js: 411ms, application-code: 147ms)

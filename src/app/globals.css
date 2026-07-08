@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #faf9f6;
+  --color-foreground: #333333;
+  --color-primary: #faf9f6;
+  --color-secondary: #f4f1ea;
+  --color-accent: #8c7e6d;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+body {
+  color: var(--color-foreground);
+  background: var(--color-background);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+.subtle-texture {
+  background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+}
+
+@layer components {
+  .btn {
+    @apply px-6 py-2 transition-all duration-200 border border-transparent;
+  }
+
+  .btn-primary {
+    @apply bg-accent text-white hover:opacity-90;
+  }
+
+  .btn-outline {
+    @apply border-accent text-accent hover:bg-accent hover:text-white;
+  }
+}
